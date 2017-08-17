@@ -1,1 +1,1 @@
-Welcome to the InfiniteCollectionView wiki!
+* [InfiniteCollectionView](InfiniteCollectionView)
